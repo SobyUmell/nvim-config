@@ -102,6 +102,13 @@ return {
 			filetypes = { "html", "typescriptreact", "javascriptreact", "css", "sass", "scss", "less", "svelte" },
 		})
 
+		vim.lsp.config("clangd", {
+			on_attach = lsp_attach,
+			capabilities = capabilities,
+			filetypes = { "c", "cpp", "objc", "objcpp", "cuda", "proto" },
+			single_file_support = true,
+		})
+
 		vim.lsp.config("lua_ls", {
 			settings = {
 				Lua = {
