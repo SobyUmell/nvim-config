@@ -1,0 +1,3 @@
+"{a-z | A-Z}y{specify} - copy a specified text to a register, for example "ayiw copies a word to "a" register.
+"{a-z | A-Z}p - paste text from a specified register, for example "ap pastes a word from "a" register.
+

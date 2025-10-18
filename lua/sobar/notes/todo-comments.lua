@@ -1,0 +1,6 @@
+-- TODO: todo comment
+-- HACK: hack comment
+-- PERF: perfect comment 
+-- NOTE: note comment 
+-- FIX: fix note
+-- WARNING: warning note

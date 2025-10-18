@@ -1,0 +1,6 @@
+
+q{a-z | A-Z}{actions}q - To record a macro I type q and choose a register to record and then do some actions and then type q to finish recording a macro.  
+
+@{a-z | A-Z} - executing a specific macro
+
+@@ - executing the last created macro

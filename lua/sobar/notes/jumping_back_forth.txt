@@ -1,0 +1,6 @@
+CTRL+I -> Jump backwards
+CTRL+O -> Jump forwards
+ys -> surrounding a text. For example ysiw" surrounds a word with double quotes ""
+
+
+
